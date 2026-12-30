@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ChoDoCu.Api/ChoDoCu.Api.csproj" />
+  <Project Path="ChoDoCu.Application/ChoDoCu.Application.csproj" />
+  <Project Path="ChoDoCu.Domain/ChoDoCu.Domain.csproj" />
+  <Project Path="ChoDoCu.Infrastructure/ChoDoCu.Infrastructure.csproj" />
+</Solution>

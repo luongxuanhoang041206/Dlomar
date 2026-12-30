@@ -1,0 +1,11 @@
+@ChoDoCu.Api_HostAddress = http://localhost:5283
+
+GET {{ChoDoCu.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{ChoDoCu.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
